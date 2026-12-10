@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Life | Yingying Lin</title>
+
+  <style>
+    :root {
+      --red: #882c43;
+      --text: #292b32;
+      --muted: #646774;
+      --line: #e9e3e5;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background: white;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.8;
+    }
+
+    a {
+      color: var(--red);
+      text-underline-offset: 4px;
+    }
+
+    .wrap {
+      max-width: 1040px;
+      margin: auto;
+      padding: 0 28px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.97);
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 17px 0;
+    }
+
+    .brand {
+      font-weight: 750;
+      text-decoration: none;
+    }
+
+    .links {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .links a {
+      color: var(--muted);
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    .links a:hover,
+    .links a[aria-current="page"] {
+      color: var(--red);
+    }
+
+    .links a[aria-current="page"] {
+      font-weight: 700;
+    }
+
+    main {
+      padding-top: 55px !important;
+      padding-bottom: 55px !important;
+      min-height: 75vh;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: 42px;
+      font-weight: 500;
+      margin: 0 0 30px;
+    }
+
+    p {
+      margin: 0 0 20px;
+    }
+
+    figure {
+      max-width: 380px;
+      margin: 30px auto;
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    figcaption {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 25px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .links {
+        gap: 14px;
+      }
+
+      .wrap {
+        padding: 0 22px;
+      }
+
+      h1 {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="index.html">Yingying Lin</a>
+
+        <div class="links">
+          <a href="index.html#research">Research</a>
+          <a href="index.html#publications">Publications</a>
+          <a href="index.html#grants">Grants</a>
+          <a href="index.html#experience">Experience</a>
+          <a href="index.html#contact">Contact</a>
+          <a href="life.html" aria-current="page">Life</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Life in the lab</h1>
+
+    <p>
+      I conduct research in Dr. Robert Dortch’s lab at
+      Barrow Neurological Institute.
+    </p>
+
+    <figure>
+      <img
+        src="IMG_0407.jpg"
+        alt="Group photo with colleagues at a holiday gathering"
+      >
+
+      <figcaption>
+        A holiday gathering with colleagues at Barrow Neurological Institute.
+      </figcaption>
+    </figure>
+
+    <p>
+      <a
+        href="https://www.barrowneuro.org/for-physicians-researchers/research/research-programs-labs/neuroimaging/dortch-laboratory/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Visit the Dortch Laboratory website &rarr;
+      </a>
+    </p>
+  </main>
+
+  <footer>
+    <div class="wrap">© Yingying Lin · Hosted on GitHub Pages</div>
+  </footer>
+</body>
+</html>
