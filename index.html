@@ -3,8 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>Yingying Lin | Medical Imaging Scientist</title>
-  <meta name="description" content="Yingying Lin — medical imaging scientist working on AI for medical imaging and quantitative MRI.">
+
+  <meta
+    name="description"
+    content="Yingying Lin — physician-trained medical imaging scientist working on artificial intelligence and quantitative MRI."
+  >
 
   <style>
     :root {
@@ -20,7 +25,7 @@
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 110px;
+      scroll-padding-top: 115px;
     }
 
     body {
@@ -87,6 +92,30 @@
       padding: 70px 0 60px;
     }
 
+    .hero-heading {
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(44px, 7vw, 68px);
+      font-weight: 500;
+      line-height: 1.1;
+      margin: 0 0 18px;
+    }
+
+    .position {
+      font-size: 20px;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .affiliation {
+      font-size: 16px;
+      color: var(--muted);
+      margin: 4px 0 0;
+    }
+
     .hero-layout {
       display: grid;
       grid-template-columns: minmax(0, 1fr) 240px;
@@ -98,42 +127,19 @@
       min-width: 0;
     }
 
+    .bio {
+      font-size: 17px;
+    }
+
+    .bio strong {
+      font-weight: 650;
+    }
+
     .profile-photo {
       display: block;
       width: 100%;
       height: auto;
       border-radius: 12px;
-    }
-
-    .eyebrow {
-      color: var(--red);
-      font-size: 12px;
-      font-weight: 750;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      font-family: Georgia, serif;
-      font-size: clamp(44px, 7vw, 68px);
-      font-weight: 500;
-      line-height: 1.1;
-      margin: 16px 0;
-    }
-
-    .degree {
-      font-size: 19px;
-      color: var(--muted);
-    }
-
-    .subtitle {
-      font-size: 23px;
-      color: var(--red);
-      margin: 20px 0;
-    }
-
-    .bio {
-      font-size: 17px;
     }
 
     .actions {
@@ -178,10 +184,81 @@
       margin: 0 0 16px;
     }
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
+    .tag {
+      display: inline-block;
+      background: #f5e9ed;
+      color: var(--red);
+      font-size: 12px;
+      padding: 3px 9px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+
+    .research-group {
+      margin-top: 30px;
+    }
+
+    .group-heading {
+      font-size: 19px;
+      font-weight: 700;
+      margin: 0 0 8px;
+    }
+
+    .pub {
+      padding: 21px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .pub:last-child {
+      border-bottom: none;
+    }
+
+    .pub-layout {
+      display: flex;
+      align-items: flex-start;
+      gap: 24px;
+    }
+
+    .pub-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .pub-title a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .pub-title a:hover {
+      color: var(--red);
+      text-decoration: underline;
+    }
+
+    .pub .authors {
+      margin: 8px 0 4px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .pub .venue {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .pub-figure {
+      flex: 0 0 210px;
+      width: 210px;
+      max-width: 100%;
+      margin: 0;
+    }
+
+    .pub-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--line);
+      border-radius: 6px;
     }
 
     .card {
@@ -194,31 +271,6 @@
       font-size: 15px;
       color: var(--muted);
       margin: 0;
-    }
-
-    .pub {
-      padding: 18px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .pub:last-child {
-      border-bottom: none;
-    }
-
-    .pub p {
-      margin: 4px 0 0;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .tag {
-      display: inline-block;
-      background: #f5e9ed;
-      color: var(--red);
-      font-size: 12px;
-      padding: 3px 9px;
-      border-radius: 4px;
-      margin-bottom: 12px;
     }
 
     .entry {
@@ -264,8 +316,14 @@
         justify-self: center;
       }
 
-      .grid {
-        grid-template-columns: 1fr;
+      .pub-layout {
+        flex-direction: column;
+      }
+
+      .pub-figure {
+        flex-basis: auto;
+        width: 100%;
+        max-width: 360px;
       }
 
       .wrap {
@@ -288,7 +346,6 @@
         <a class="brand" href="#about">Yingying Lin</a>
 
         <div class="links">
-          <a href="#research">Research</a>
           <a href="#publications">Publications</a>
           <a href="#grants">Grants</a>
           <a href="#experience">Experience</a>
@@ -300,36 +357,52 @@
   </header>
 
   <main class="wrap">
+
+    <!-- ABOUT -->
+
     <div class="hero" id="about">
+      <div class="hero-heading">
+        <h1>Yingying Lin</h1>
+
+        <p class="position">Postdoctoral Research Scholar</p>
+
+        <p class="affiliation">
+          Arizona State University · Research at Barrow Neurological Institute
+        </p>
+      </div>
+
       <div class="hero-layout">
         <div class="hero-content">
-          <div class="eyebrow">Medical Imaging Scientist</div>
-
-          <h1>Yingying Lin</h1>
-
-          <div class="degree">Ph.D., MMedSc</div>
-
-          <p class="subtitle">
-            AI for Medical Imaging · Quantitative MRI
-          </p>
-
           <div class="bio">
             <p>
-              I am a Postdoctoral Research Scholar at Arizona State University,
-              conducting research at Barrow Neurological Institute. My work focuses
-              on deep learning for diffusion MRI, quantitative MRI,
-              and clinically motivated medical image analysis.
+              I am a physician-trained medical imaging scientist and a
+              Postdoctoral Research Scholar at
+              <a href="https://www.asu.edu/">Arizona State University</a>,
+              conducting research in
+              <a href="https://www.barrowneuro.org/for-physicians-researchers/research/research-programs-labs/neuroimaging/dortch-laboratory/">
+                Dr. Richard Dortch’s laboratory
+              </a>
+              at
+              <a href="https://www.barrowneuro.org/">
+                Barrow Neurological Institute</a>.
+              My work focuses on <strong>AI for medical imaging</strong> and
+              <strong>quantitative MRI</strong>, including deep learning for
+              diffusion MRI and clinically motivated medical image analysis.
             </p>
 
             <p>
               With a background in clinical medicine and a Ph.D. in Diagnostic
-              Radiology from the University of Hong Kong, I connect clinical
-              questions with advances in artificial intelligence and MRI.
-              My research focuses on AI methods for MRI enhancement and analysis,
-              including image denoising, segmentation, classification, and
-              automated quantitative assessment. Applications include spinal cord
-              imaging, myelin water assessment in multiple sclerosis, and
-              inflammation scoring in axial spondyloarthritis.
+              Radiology from
+              <a href="https://www.hku.hk/">the University of Hong Kong</a>,
+              I connect clinical questions with advances in artificial
+              intelligence and MRI. My research focuses on AI methods for
+              MRI enhancement and analysis, including
+              <strong>image denoising, segmentation, classification, and
+              automated quantitative assessment</strong>.
+              Applications include <strong>spinal cord imaging</strong>,
+              <strong>myelin water assessment in multiple sclerosis</strong>,
+              and <strong>inflammation scoring in axial
+              spondyloarthritis</strong>.
             </p>
           </div>
 
@@ -354,105 +427,208 @@
       </div>
     </div>
 
-    <section id="research">
-      <h2>Research interests</h2>
-
-      <div class="grid">
-        <div class="card">
-          <h3>Diffusion MRI &amp; self-supervised learning</h3>
-          <p>
-            Developing denoising methods to improve diffusion MRI quality
-            and support quantitative spinal cord imaging.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>Quantitative MRI &amp; myelin imaging</h3>
-          <p>
-            Using magnetic resonance fingerprinting to characterize tissue
-            properties and assess myelin water in multiple sclerosis.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>AI for clinical image analysis</h3>
-          <p>
-            Automating the detection, segmentation, and scoring of imaging
-            findings, with a focus on inflammatory disease.
-          </p>
-        </div>
-      </div>
-    </section>
+    <!-- PUBLICATIONS -->
 
     <section id="publications">
       <h2>Selected publications</h2>
       <span class="tag">First-author publications</span>
 
-      <article class="pub">
-        <h3>
-          Deep learning algorithm for semiquantification of spinal inflammation
-          in axial spondyloarthritis
+      <div class="research-group">
+        <h3 class="group-heading">
+          AI for inflammation assessment in axial spondyloarthritis
         </h3>
-        <p>
-          <strong>Yingying Lin</strong> et al. ·
-          <em>RMD Open</em> · 2026
-        </p>
-      </article>
 
-      <article class="pub">
-        <h3>
-          Quantitative Myelin Water Assessment for Multiple Sclerosis Using
-          Multi-Inversion Magnetic Resonance Fingerprinting
-        </h3>
-        <p>
-          <strong>Yingying Lin</strong> et al. ·
-          <em>Medical Physics</em> · 2024
-        </p>
-      </article>
+        <article class="pub">
+          <div class="pub-layout">
+            <div class="pub-content">
+              <h3 class="pub-title">
+                <a
+                  href="https://doi.org/10.1136/rmdopen-2025-006403"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Deep learning algorithm for semiquantification of spinal
+                  inflammation in axial spondyloarthritis
+                </a>
+              </h3>
 
-      <article class="pub">
-        <h3>
-          Deep learning algorithm of the SPARCC scoring system in SI joint MRI
-        </h3>
-        <p>
-          <strong>Yingying Lin</strong> et al. ·
-          <em>Journal of Magnetic Resonance Imaging</em> · 2024
-        </p>
-      </article>
+              <p class="authors">
+                <strong>Yingying Lin</strong>, Ho Yin Chung, Cao Peng,
+                Kam Ho Lee, Vince Wing Hang Lau, Seda Nur Aydoğdu,
+                Eugenia Yue Tian Lung, Brian De Yu Ma, Weiqiang Lin,
+                Shirley CW Chan.
+              </p>
 
-      <article class="pub">
-        <h3>
-          A deep neural network for MRI spinal inflammation in axial
-          spondyloarthritis
-        </h3>
-        <p>
-          <strong>Yingying Lin</strong> et al. ·
-          <em>European Spine Journal</em> · 2024
-        </p>
-      </article>
+              <p class="venue"><em>RMD Open</em> · 2026</p>
+            </div>
 
-      <article class="pub">
-        <h3>
-          Deep learning algorithms for magnetic resonance imaging of inflammatory
-          sacroiliitis in axial spondyloarthritis
-        </h3>
-        <p>
-          <strong>Karina Yingying Lin</strong> et al. ·
-          <em>Rheumatology</em> · 2022
-        </p>
-      </article>
+            <!--
+              上传流程图并命名为 pipeline-spine-scoring.jpg 后，
+              删除下面 figure 前后的注释符号，即可显示右侧图片。
 
-      <article class="pub">
-        <h3>
-          Evaluation of pediatric hydronephrosis using deep learning quantification
-          of fluid-to-kidney-area ratio by ultrasonography
+            <figure class="pub-figure">
+              <a
+                href="https://doi.org/10.1136/rmdopen-2025-006403"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="pipeline-spine-scoring.jpg"
+                  alt="Pipeline for automated spinal inflammation scoring"
+                  loading="lazy"
+                >
+              </a>
+            </figure>
+
+            -->
+          </div>
+        </article>
+
+        <article class="pub">
+          <div class="pub-layout">
+            <div class="pub-content">
+              <h3 class="pub-title">
+                <a
+                  href="https://doi.org/10.1002/jmri.29211"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Deep learning algorithm of the SPARCC scoring system
+                  in SI joint MRI
+                </a>
+              </h3>
+
+              <p class="authors">
+                <strong>Yingying Lin</strong>, Peng Cao,
+                Shirley Chiu Wai Chan, Kam Ho Lee,
+                Vince Wing Hang Lau, Ho Yin Chung.
+              </p>
+
+              <p class="venue">
+                <em>Journal of Magnetic Resonance Imaging</em> · 2024
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub">
+          <div class="pub-layout">
+            <div class="pub-content">
+              <h3 class="pub-title">
+                <a
+                  href="https://doi.org/10.1007/s00586-023-08099-0"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  A deep neural network for MRI spinal inflammation
+                  in axial spondyloarthritis
+                </a>
+              </h3>
+
+              <p class="authors">
+                <strong>Yingying Lin</strong>, Shirley Chiu Wai Chan,
+                Ho Yin Chung, Kam Ho Lee, Peng Cao.
+              </p>
+
+              <p class="venue">
+                <em>European Spine Journal</em> · 2024
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub">
+          <div class="pub-layout">
+            <div class="pub-content">
+              <h3 class="pub-title">
+                <a
+                  href="https://doi.org/10.1093/rheumatology/keac059"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Deep learning algorithms for magnetic resonance imaging
+                  of inflammatory sacroiliitis in axial spondyloarthritis
+                </a>
+              </h3>
+
+              <p class="authors">
+                <strong>Karina Ying Ying Lin</strong>, Cao Peng,
+                Kam Ho Lee, Shirley Chiu Wai Chan, Ho Yin Chung.
+              </p>
+
+              <p class="venue"><em>Rheumatology</em> · 2022</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="research-group">
+        <h3 class="group-heading">
+          Quantitative MRI &amp; myelin imaging
         </h3>
-        <p>
-          <strong>Yingying Lin</strong> et al. ·
-          <em>Abdominal Radiology</em> · 2021
-        </p>
-      </article>
+
+        <article class="pub">
+          <div class="pub-layout">
+            <div class="pub-content">
+              <h3 class="pub-title">
+                <a
+                  href="https://doi.org/10.1002/mp.17461"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Quantitative Myelin Water Assessment for Multiple Sclerosis
+                  Using Multi-Inversion Magnetic Resonance Fingerprinting
+                </a>
+              </h3>
+
+              <p class="authors">
+                <strong>Yingying Lin</strong>, Koon-Ho Chan,
+                Henry Ka-Fung Mak, Krystal Xiwing Yau, Peng Cao.
+              </p>
+
+              <p class="venue">
+                <em>Medical Physics</em> · 2024 (online publication)
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="research-group">
+        <h3 class="group-heading">
+          AI for ultrasound image analysis
+        </h3>
+
+        <article class="pub">
+          <div class="pub-layout">
+            <div class="pub-content">
+              <h3 class="pub-title">
+                <a
+                  href="https://pubmed.ncbi.nlm.nih.gov/34227014/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Evaluation of pediatric hydronephrosis using deep learning
+                  quantification of fluid-to-kidney-area ratio
+                  by ultrasonography
+                </a>
+              </h3>
+
+              <p class="authors">
+                <strong>Yingying Lin</strong>, Pek-Lan Khong,
+                Zhiying Zou, Peng Cao.
+              </p>
+
+              <p class="venue">
+                <em>Abdominal Radiology</em> · 2021
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
     </section>
+
+    <!-- GRANTS -->
 
     <section id="grants">
       <h2>Research funding</h2>
@@ -468,6 +644,8 @@
         </p>
       </div>
     </section>
+
+    <!-- EXPERIENCE AND EDUCATION -->
 
     <section id="experience">
       <h2>Experience &amp; education</h2>
@@ -506,6 +684,8 @@
       </div>
     </section>
 
+    <!-- CONTACT -->
+
     <section id="contact">
       <h2>Get in touch</h2>
 
@@ -522,7 +702,6 @@
         <a href="https://github.com/KarinaYingying">KarinaYingying</a>
       </p>
     </section>
-  
   </main>
 
   <footer>
